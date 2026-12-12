@@ -100,7 +100,7 @@ elseif has('python3')
     endfunction
 
     " renovate: datasource=git-refs depName=ycm-core/YouCompleteMe packageName=https://github.com/ycm-core/YouCompleteMe.git currentValue=master
-    Plug 'ycm-core/YouCompleteMe', { 'commit': 'd4c91430b70a21ce471c8572400b647d313995b4', 'do': function('BuildYCM') }
+    Plug 'ycm-core/YouCompleteMe', { 'commit': 'bbbf631c968a86d2af085baf81c96c5482696371', 'do': function('BuildYCM') }
 endif
 
 " coverage report for Python
