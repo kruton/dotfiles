@@ -200,7 +200,7 @@ Plug 'bazelbuild/vim-bazel', { 'commit': '31b0d5e4f51da1aeb56d65bf505a744e6de405
 
 " Helps with running unit tests
 " renovate: datasource=git-refs depName=vim-test/vim-test packageName=https://github.com/vim-test/vim-test.git currentValue=master
-Plug 'vim-test/vim-test', { 'commit': '53ee39dd978021953dc583ad2231e6fa96f0e0bc',
+Plug 'vim-test/vim-test', { 'commit': '5228f530e4dbc65e85c218d52010fa6d318ab8be',
     \ 'on': [ 'TestNearest',
     \         'TestFile',
     \         'TestSuite',
