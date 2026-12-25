@@ -2,4 +2,4 @@ runtimes:
   # renovate: datasource=node-version depName=node
   node: '26.15.1'
   # renovate: datasource=ruby-version depName=ruby
-  ruby: '4.0.10'
+  ruby: '4.1.0'
