@@ -33,7 +33,7 @@ Plug 'vim-syntastic/syntastic', { 'commit': '8d5e37c29cf5952fbf300b9230bffe424c6
 
 " Allows quick comment in many languages
 " renovate: datasource=git-refs depName=tomtom/tcomment_vim packageName=https://github.com/tomtom/tcomment_vim.git currentValue=master
-Plug 'tomtom/tcomment_vim', { 'commit': '48ab639a461d9b8344f7fee06cb69b4374863b13' }
+Plug 'tomtom/tcomment_vim', { 'commit': '91b12037d6fe78b0b04333fd74a13b3d7e99bc54' }
 
 " Git integration
 " renovate: datasource=git-refs depName=tpope/vim-fugitive packageName=https://github.com/tpope/vim-fugitive.git currentValue=master
