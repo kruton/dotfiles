@@ -19,7 +19,7 @@ Plug 'Bogdanp/browser-connect.vim', { 'commit': '1b2038f646b8b765ce2cdae4242a66e
 
 " Provides a class outline for files in a separate window
 " renovate: datasource=git-refs depName=preservim/tagbar packageName=https://github.com/preservim/tagbar.git currentValue=master
-Plug 'preservim/tagbar', { 'commit': '07cb8247487208124978daff8e13624667635457' }
+Plug 'preservim/tagbar', { 'commit': '9a10ce77fe52c147d52af15ef8ffc77b0da5338f' }
 
 " Gives better numbering depending on what mode you're in.
 " renovate: datasource=git-refs depName=myusuf3/numbers.vim packageName=https://github.com/myusuf3/numbers.vim.git currentValue=master
